@@ -13,7 +13,7 @@ function LibraryIcon() {
   return <svg viewBox="0 0 24 24" aria-hidden="true" className="h-6 w-6 fill-none stroke-current stroke-2"><path d="M4 4v16M9 4v16M14 4v16M19 4v16" /></svg>;
 }
 
-function Sidebar() {
+function Sidebar({ onSearchClick, onExploreClick }) {
   const [isExpanded, setIsExpanded] = useState(true);
 
   return (
@@ -22,9 +22,9 @@ function Sidebar() {
         <a href="#inicio" aria-current="page" className="group flex items-center gap-4 rounded-md px-3 py-3 text-sm font-semibold text-white transition-colors hover:bg-white/5 max-md:justify-center max-md:px-2">
           <span className="text-white"><HomeIcon /></span><span className="max-md:hidden">Início</span>
         </a>
-        <a href="#buscar" className="group flex items-center gap-4 rounded-md px-3 py-3 text-sm font-semibold text-zinc-400 transition-colors hover:text-white max-md:justify-center max-md:px-2">
+        <button type="button" onClick={onSearchClick} className="group flex w-full items-center gap-4 rounded-md px-3 py-3 text-left text-sm font-semibold text-zinc-400 transition-colors hover:text-white max-md:justify-center max-md:px-2">
           <span><SearchIcon /></span><span className="max-md:hidden">Buscar</span>
-        </a>
+        </button>
       </nav>
 
       <section aria-label="Sua biblioteca" className="flex min-h-0 flex-1 flex-col rounded-lg bg-[#181818]">
@@ -39,7 +39,7 @@ function Sidebar() {
           <div className="mx-3 mb-3 rounded-lg bg-[#242424] p-4 max-md:hidden">
             <p className="text-sm font-semibold">Crie sua coleção</p>
             <p className="mt-1 text-xs text-zinc-400">Seus álbuns favoritos, sempre por perto.</p>
-            <button type="button" className="mt-4 rounded-full bg-white px-4 py-2 text-xs font-bold text-black transition hover:scale-105">Explorar músicas</button>
+            <button type="button" onClick={onExploreClick} className="mt-4 rounded-full bg-white px-4 py-2 text-xs font-bold text-black transition hover:scale-105">Explorar músicas</button>
           </div>
           <div className="min-h-0 flex-1 overflow-y-auto px-2 pb-3">
             <p className="px-2 pb-2 pt-1 text-[10px] font-bold uppercase tracking-[0.18em] text-zinc-500 max-md:hidden">Recentes</p>

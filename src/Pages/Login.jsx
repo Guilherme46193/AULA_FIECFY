@@ -30,7 +30,7 @@ function Login({ onLogin }) {
       <div className="absolute inset-0 bg-black/65" aria-hidden="true" />
       <section className="relative z-10 w-full max-w-md rounded-2xl border border-white/10 bg-zinc-900/90 p-8 shadow-2xl backdrop-blur-sm sm:p-10">
         <a href="/" className="mb-10 inline-flex items-center gap-2 text-2xl font-bold tracking-tight">
-          <FaSpotify className="text-3xl text-blue-500" aria-hidden="true" /> fiecfy
+          <FaSpotify className="text-3xl text-blue-500" aria-hidden="true" /> Bluefy
         </a>
         <h1 className="text-3xl font-bold">Bem-vindo de volta</h1>
         <p className="mt-2 text-sm text-zinc-400">Entre na sua conta e curta suas músicas.</p>
