@@ -14,7 +14,7 @@ export const PlaylistBiblioteca =[
     {
   id: 3,
     title: 'Astroworld',
-    description: 'Album • Travis Scoot',
+    description: 'Álbum • Travis Scott',
     imgurl: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREoUCHou8aoflvuuLt9jhX8hi5YFI8786VkxproHQLTw&s=10"
 },
     {

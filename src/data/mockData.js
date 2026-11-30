@@ -1,4 +1,4 @@
-export const playlistData = [
+﻿export const playlistData = [
     {
   id: 1,
     title: "333",
@@ -7,7 +7,7 @@ export const playlistData = [
 },
     {
   id: 2,
-    title: "Maquina do tempo",
+    title: "Máquina do tempo",
     description: 'Album • Matuê',
     imgurl: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQznUaEHZQ1_JyTz9c2JoP5z3MvsCwYlFSwtZSz-NGpJA&s=10"
 },
@@ -20,7 +20,7 @@ export const playlistData = [
     {
   id: 4,
     title: "Groupies",
-    description: "Musica • Doode, Teto, Matuê",
+    description: "Música • Doode, Teto, Matuê",
     imgurl:"https://cdn-images.dzcdn.net/images/cover/ecdd212c8d9f5a45374f3d95bedbdf9a/0x1900-000000-80-0-0.jpg"
 },
     {
@@ -37,3 +37,4 @@ export const playlistData = [
 },
  
 ]
+

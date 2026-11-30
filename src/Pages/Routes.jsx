@@ -27,7 +27,7 @@ function Routes() {
 
   if (pagina === '/home') {
     return (
-      <Home />
+      <Home onCadastro={() => navegar('/cadastro')} onLogin={() => navegar('/')} />
     );
   }
 
