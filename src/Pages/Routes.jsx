@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import Home from './Home.jsx';
 import Login from './Login.jsx';
+import Cadastro from './Cadastro.jsx';
 
 function Routes() {
   const [pagina, setPagina] = useState(window.location.pathname);
@@ -19,13 +20,22 @@ function Routes() {
     setPagina('/home');
   }
 
+  function navegar(caminho) {
+    window.history.pushState({}, '', caminho);
+    setPagina(caminho);
+  }
+
   if (pagina === '/home') {
     return (
       <Home />
     );
   }
 
-  return <Login onLogin={irParaHome} />;
+  if (pagina === '/cadastro') {
+    return <Cadastro onCadastro={irParaHome} onLogin={() => navegar('/')} />;
+  }
+
+  return <Login onLogin={irParaHome} onCadastro={() => navegar('/cadastro')} />;
 }
 
 export default Routes;

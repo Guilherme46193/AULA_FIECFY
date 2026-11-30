@@ -3,7 +3,7 @@ import fundoTravis from '../assets/fundotravis.png';
 import { FaEye, FaEyeSlash } from "react-icons/fa6";
 import { FaSpotify } from 'react-icons/fa';
 
-function Login({ onLogin }) {
+function Login({ onLogin, onCadastro }) {
   const [email, setEmail] = useState('');
   const [senha, setSenha] = useState('');
   const [mostrarSenha, setMostrarSenha] = useState(false);
@@ -58,7 +58,7 @@ function Login({ onLogin }) {
           <button type="submit" className="w-full rounded-full bg-blue-500 py-3 font-bold text-black transition hover:scale-[1.02] hover:bg-blue-500">Entrar</button>
         </form>
 
-        <p className="mt-8 text-center text-sm text-zinc-400">Ainda não tem conta? <button type="button" className="font-semibold text-white underline underline-offset-4 hover:text-blue-400">Inscreva-se</button></p>
+        <p className="mt-8 text-center text-sm text-zinc-400">Ainda não tem conta? <button type="button" onClick={onCadastro} className="font-semibold text-white underline underline-offset-4 hover:text-blue-400">Inscreva-se</button></p>
       </section>
     </main>
   );

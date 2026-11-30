@@ -1,8 +1,6 @@
-    function Button ({children}) {
+    function Button ({children, type = 'button', onClick, className = ''}) {
         return(
-            <div>
-                <button className="bg-blue-500 text-center rounded-full w-30 font-bold h-9">{children}</button>
-            </div>
+                <button type={type} onClick={onClick} className={`bg-blue-500 text-center rounded-full font-bold transition hover:scale-[1.02] hover:bg-blue-400 ${className}`}>{children}</button>
         )
     }
     export default Button
